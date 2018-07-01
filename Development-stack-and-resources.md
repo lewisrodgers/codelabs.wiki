@@ -37,7 +37,7 @@ Linting ([jslint vs jshint vs eslint](https://stackoverflow.com/questions/680330
 
 ## Testing
 
-[Write tests. Not too many. Mostly integration.](https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c)
+[Write tests. Not too many. Mostly integration.](https://blog.kentcdodds.com/write-tests-not-too-many-mostly-integration-5e8c7fff591c)  
 [Reddit: Testing before Git push vs after](https://www.reddit.com/r/devops/comments/4kvi79/testing_before_git_push_vs_after/)  
 [Article: Angular Testing: A Developer’s Introduction — SitePoint](https://www.sitepoint.com/angular-testing-introduction/)  
 [Karma](https://karma-runner.github.io)  
